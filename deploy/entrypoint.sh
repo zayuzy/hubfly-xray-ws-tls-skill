@@ -18,7 +18,7 @@ case "$WSPATH" in
 esac
 
 CFG=/tmp/xray-config.json
-cat > "$CFG" <<JSON
+cat >"$CFG" <<JSON
 {
   "log": { "loglevel": "warning" },
   "inbounds": [
@@ -27,7 +27,7 @@ cat > "$CFG" <<JSON
       "port": ${PORT},
       "protocol": "vless",
       "settings": {
-        "clients": [ { "id": "${UUID}", "encryption": "none" } ],
+        "clients": [ { "id": "${UUID}" } ],
         "decryption": "none"
       },
       "streamSettings": {
